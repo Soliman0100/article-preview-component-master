@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Article preview component</title>
+</head>
+<body>
+  <main>
+    <section>
+      <div class="container">
+        <div class="image">
+          <img src="drawers.jpg" alt="...">
+        </div>
+        <div class="content">
+          <h2>
+            Shift the overall look and feel by adding these wonderful 
+            touches to furniture in your home
+          </h2>
+          <p>
+            Ever been in a room and felt like something was missing? Perhaps 
+            it felt slightly bare and uninviting. I’ve got some simple tips 
+            to help you make any room feel complete.
+          </p>
+          <div class="down">
+            <div class="right">
+              <div class="icon">
+                <img src="avatar-michelle.jpg" alt="">
+              </div>
+              <div class="title">
+                <h5>Michelle Appleton</h5>
+                <h6>28 Jun 2020</h6>
+              </div>
+            </div>
+            <div class="left">
+              <img src="icon-share.svg" alt="">
+              <div class="share">
+                <ul>
+                  <li>Share</li>
+                  <li><img src="icon-facebook.svg" alt=""></li>
+                  <li><img src="icon-twitter.svg" alt=""></li>
+                  <li><img src="icon-pinterest.svg" alt=""></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    let left = document.querySelector(".left");
+    let share  = document.querySelector(".share")
+    left.onclick = ()=>{
+      share.classList.toggle("show")
+    }
+  </script>
+</body>
+</html>
